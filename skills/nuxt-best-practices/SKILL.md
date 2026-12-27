@@ -9,7 +9,7 @@ metadata:
 
 # Nuxt Best Practices
 
-Comprehensive performance optimization guide for Nuxt 4 applications (current: Nuxt 4.6/4.7, with notes for 3.x apps approaching EOL). Contains 30 rules across 11 categories, prioritized by impact to guide automated refactoring and code generation.
+Comprehensive performance optimization guide for Nuxt 4 applications (current: Nuxt 4.6/4.7, with notes for 3.x apps approaching EOL). Contains 31 rules across 11 categories, prioritized by impact to guide automated refactoring and code generation.
 
 ## When to Apply
 
@@ -69,6 +69,7 @@ Reference these guidelines when:
 - `server-runtime-config` - Use useRuntimeConfig, never process.env
 - `server-error-handling` - Use createError for consistent error responses
 - `server-middleware-order` - Understand middleware execution order
+- `server-post-quantum-check` - Test post-quantum support on the live host; report key exchange and signatures separately
 
 ### 4. Rendering Modes (HIGH)
 
